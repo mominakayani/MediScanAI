@@ -30,7 +30,7 @@ scan_lottie = load_lottie_url("https://assets8.lottiefiles.com/packages/lf20_5nj
 def load_model_cached():
     try:
         # Update path if your model is in a subfolder
-        return load_model("pneumonia_model_MediScanAI.keras") 
+         return load_model("pneumonia_model_MediScanAl.keras")
     except Exception as e:
         st.error(f"Model loading failed: {str(e)}")
         return None
