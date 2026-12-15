@@ -1,8 +1,9 @@
+
 streamlit
 tensorflow
 pillow
-opencv-python
 reportlab
 requests
 streamlit-lottie
 numpy
+opencv-python-headless
