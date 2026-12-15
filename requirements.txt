@@ -6,3 +6,4 @@ reportlab
 requests
 streamlit-lottie
 numpy
+opencv-python-headless
